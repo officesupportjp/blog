@@ -24,11 +24,17 @@ Microsoft 365 Apps において、サインイン済みの状態であっても�
 
 <br>
 
-## 発生バージョンについて
-2026/12 までに公開された Microsoft 365 Apps のバージョン 2608 から 2611 で発生する可能性があることを確認しております。
+## 発生条件について
+以下の 2 つの条件を満たした場合、事象が生じる可能性がございます。
+
+1) 2026/12 までに公開された Microsoft 365 Apps のバージョン 2608 から 2611 をご利用されている
 [Microsoft 365 Apps の更新履歴 (日付別の一覧)](https://learn.microsoft.com/ja-jp/officeupdates/update-history-microsoft365-apps-by-date)
 
-該当しない場合、[Office のサインインのトラブルシュートについて](https://officesupportjp.github.io/blog/clla7sav30001akkj8j1m1u3f/)をご実施ください。
+2) `%LOCALAPPDATA%\Microsoft\OneAuth\accounts` に移動し、拡張子 .tmp のファイルが存在する
+
+
+該当しない場合、別事象の切り分けのため、[Office のサインインのトラブルシュートについて](https://officesupportjp.github.io/blog/clla7sav30001akkj8j1m1u3f/)をご実施ください。
+
 
 <br>
 
@@ -37,7 +43,7 @@ Microsoft 365 Apps において、サインイン済みの状態であっても�
 **ただし、バージョン 2610、2611 の場合、後に事象が再発する可能性がございますため、恒久対処をお待ちいただけますと幸いです。**
 
 - **手順 (UI から実施する場合)**
-1. `%LOCALAPPDATA%\Microsoft\OneAuth\accounts` に移動し、拡張子が .tmp のファイルを全て削除して下さい。
+1. `%LOCALAPPDATA%\Microsoft\OneAuth\accounts` に移動し、拡張子 .tmp のファイルを全て削除して下さい。
 ※ .tmp が存在しない場合、本事象には該当いたしません。
 
 
@@ -60,5 +66,8 @@ del /f /q "%LOCALAPPDATA%\Microsoft\OneAuth\accounts\*.tmp"
 今回の投稿は以上です。
 
 <br>
+
+<span style="color:#ff0000">**2026/12/14  Update**</span>  
+<span style="color:#339966">発生条件を編集しました</span>
 
 **本情報の内容 (添付文書、リンク先などを含む) は、作成日時点でのものであり、予告なく変更される場合があります。**
