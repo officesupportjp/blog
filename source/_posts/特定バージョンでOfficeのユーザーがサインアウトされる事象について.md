@@ -28,7 +28,7 @@ Microsoft 365 Apps において、サインイン済みの状態であっても�
 2026/12 までに公開された Microsoft 365 Apps のバージョン 2608 から 2611 で発生する可能性があることを確認しております。
 [Microsoft 365 Apps の更新履歴 (日付別の一覧)](https://learn.microsoft.com/ja-jp/officeupdates/update-history-microsoft365-apps-by-date)
 
-該当しない場合、[Office のサインインのトラブルシュートについて](https://officesupportjp.github.io/blog/cl0m6umvg001gi4vsgppfcmk0/index.html)をご実施ください。
+該当しない場合、[Office のサインインのトラブルシュートについて](https://officesupportjp.github.io/blog/clla7sav30001akkj8j1m1u3f/)をご実施ください。
 
 <br>
 
