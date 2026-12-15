@@ -1,11 +1,14 @@
 ---
 title: 特定バージョンでOfficeのユーザーがサインアウトされる事象について
 date: '2026-12-14'
-lastupdate: '2026-12-14'
+lastupdate: '2026-12-15'
 tags:
   - サインイン、認証
 id: cmxmluo0300ao3kkjdzag2lwk
 ---
+
+<span style="color:#ff0000">**2026/12/15 Update**</span>  
+<span style="color:#339966">「恒久対処について」を更新しました。</span>  
 
 こんにちは、Office サポートチームです。 
 本記事では、特定バージョンで Office ユーザーがサインアウトされる事象について説明します。
@@ -61,8 +64,12 @@ del /f /q "%LOCALAPPDATA%\Microsoft\OneAuth\accounts\*.tmp"
 <br>
 
 ## 恒久対処について
-現在、弊社開発部門にて本事象への対処を進めており、2027/1 の公開に向けて対応を行っております。
-修正プログラムの提供状況など、追加でご案内できる情報が確認されましたら、本記事を更新する予定です。
+~~現在、弊社開発部門にて本事象への対処を進めており、2027/1 の公開に向けて対応を行っております。~~
+~~修正プログラムの提供状況など、追加でご案内できる情報が確認されましたら、本記事を更新する予定です。~~
+
+<span style="color:#ff0000"> 現在、本事象は</span> [MO1588495](https://admin.cloud.microsoft/?source=applauncher#/servicehealth/:/alerts/MO1588495) <span style="color:#ff0000">として対応を行っております。対応完了次第、本 Blog も更新予定ですが、
+最新情報は Microsoft 365 管理センター - サービス正常性より、</span>[MO1588495](https://admin.cloud.microsoft/?source=applauncher#/servicehealth/:/alerts/MO1588495) <span style="color:#ff0000">をご確認ください。
+</span>
 
 今回の投稿は以上です。
 
@@ -70,5 +77,7 @@ del /f /q "%LOCALAPPDATA%\Microsoft\OneAuth\accounts\*.tmp"
 
 <span style="color:#ff0000">**2026/12/14  Update**</span>  
 <span style="color:#339966">発生条件を整理しました</span>
+<span style="color:#ff0000">**2026/12/15  Update**</span>  
+<span style="color:#339966">恒久対処を更新しました</span>
 
 **本情報の内容 (添付文書、リンク先などを含む) は、作成日時点でのものであり、予告なく変更される場合があります。**
