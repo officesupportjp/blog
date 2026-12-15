@@ -1,6 +1,7 @@
 ---
 title: 特定バージョンでOfficeのユーザーがサインアウトされる事象について
 date: '2026-12-14'
+lastupdate: '2026-12-14'
 tags:
   - サインイン、認証
 id: cmxmluo0300ao3kkjdzag2lwk
@@ -28,9 +29,9 @@ Microsoft 365 Apps において、サインイン済みの状態であっても�
 以下の 2 つの条件を満たした場合、事象が生じる可能性がございます。
 
 1) 2026/12 までに公開された Microsoft 365 Apps のバージョン 2608 から 2611 をご利用されている
-[Microsoft 365 Apps の更新履歴 (日付別の一覧)](https://learn.microsoft.com/ja-jp/officeupdates/update-history-microsoft365-apps-by-date)
+参考 : [Microsoft 365 Apps の更新履歴 (日付別の一覧)](https://learn.microsoft.com/ja-jp/officeupdates/update-history-microsoft365-apps-by-date)
 
-2) `%LOCALAPPDATA%\Microsoft\OneAuth\accounts` に移動し、拡張子 .tmp のファイルが存在する
+2) `%LOCALAPPDATA%\Microsoft\OneAuth\accounts` に、拡張子 .tmp のファイルが存在する
 
 
 該当しない場合、別事象の切り分けのため、[Office のサインインのトラブルシュートについて](https://officesupportjp.github.io/blog/clla7sav30001akkj8j1m1u3f/)をご実施ください。
@@ -68,6 +69,6 @@ del /f /q "%LOCALAPPDATA%\Microsoft\OneAuth\accounts\*.tmp"
 <br>
 
 <span style="color:#ff0000">**2026/12/14  Update**</span>  
-<span style="color:#339966">発生条件を編集しました</span>
+<span style="color:#339966">発生条件を整理しました</span>
 
 **本情報の内容 (添付文書、リンク先などを含む) は、作成日時点でのものであり、予告なく変更される場合があります。**
