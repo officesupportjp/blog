@@ -1,7 +1,7 @@
 ---
 title: 特定バージョンでOfficeのユーザーがサインアウトされる事象について
 date: '2026-12-14'
-lastupdate: '2026-12-15'
+lastupdate: '2026-12-16'
 tags:
   - サインイン、認証
 id: cmxmluo0300ao3kkjdzag2lwk
@@ -9,6 +9,9 @@ id: cmxmluo0300ao3kkjdzag2lwk
 
 <span style="color:#ff0000">**2026/12/15 Update**</span>  
 <span style="color:#339966">「恒久対処について」を更新しました。</span>  
+
+<span style="color:#ff0000">**2026/12/16 Update**</span>  
+<span style="color:#339966">「発生条件について」「暫定回避策について」を更新しました。</span>  
 
 こんにちは、Office サポートチームです。 
 本記事では、特定バージョンで Office ユーザーがサインアウトされる事象について説明します。
@@ -29,27 +32,30 @@ Microsoft 365 Apps において、サインイン済みの状態であっても�
 <br>
 
 ## 発生条件について
-以下の 2 つの条件を満たした場合、事象が生じる可能性がございます。
 
 1) 2026/12 までに公開された Microsoft 365 Apps のバージョン 2608 から 2611 をご利用されている
 参考 : [Microsoft 365 Apps の更新履歴 (日付別の一覧)](https://learn.microsoft.com/ja-jp/officeupdates/update-history-microsoft365-apps-by-date)
 
-2) `%LOCALAPPDATA%\Microsoft\OneAuth\accounts` に、拡張子 .tmp のファイルが存在する
+~~2) `%LOCALAPPDATA%\Microsoft\OneAuth\accounts` に、拡張子 .tmp のファイルが存在する~~
+　<span style="color:#ff0000"> 拡張子 .tmp の存在有無のみには依存しないため訂正 </span>
 
 
-該当しない場合、別事象の切り分けのため、[Office のサインインのトラブルシュートについて](https://officesupportjp.github.io/blog/clla7sav30001akkj8j1m1u3f/)をご実施ください。
 
 
 <br>
 
 ## 暫定回避策について
+
+**`%LOCALAPPDATA%\Microsoft\OneAuth\accounts` に、拡張子 .tmp のファイルが存在するかをご確認ください**
+
+
+■ 拡張子 .tmp のファイルが存在する場合
+
 本事象が発生した場合、以下のキャッシュを削除する対処をご実施いただき、必要に応じて再度サインインをお願いいたします。
 **ただし、バージョン 2610、2611 の場合、後に事象が再発する可能性がございますため、恒久対処をお待ちいただけますと幸いです。**
 
 - **手順 (UI から実施する場合)**
 1. `%LOCALAPPDATA%\Microsoft\OneAuth\accounts` に移動し、拡張子 .tmp のファイルを全て削除して下さい。
-※ .tmp が存在しない場合、本事象には該当いたしません。
-
 
 - **手順 (コマンドで実施する場合)**
 1. コマンドプロンプトを起動します。
@@ -60,6 +66,12 @@ Microsoft 365 Apps において、サインイン済みの状態であっても�
 ```
 del /f /q "%LOCALAPPDATA%\Microsoft\OneAuth\accounts\*.tmp"
 ```
+
+<br>
+
+■ 拡張子 .tmp のファイルが存在しない場合
+[Officeのサインインのトラブルシュートについて](https://officesupportjp.github.io/blog/clla7sav30001akkj8j1m1u3f/) の対処をご実施ください。
+
 
 <br>
 
@@ -79,5 +91,7 @@ del /f /q "%LOCALAPPDATA%\Microsoft\OneAuth\accounts\*.tmp"
 <span style="color:#339966">発生条件を整理しました</span>
 <span style="color:#ff0000">**2026/12/15  Update**</span>  
 <span style="color:#339966">恒久対処を更新しました</span>
+<span style="color:#ff0000">**2026/12/16 Update**</span>  
+<span style="color:#339966">発生条件、暫定回避策を更新しました。</span>  
 
 **本情報の内容 (添付文書、リンク先などを含む) は、作成日時点でのものであり、予告なく変更される場合があります。**
